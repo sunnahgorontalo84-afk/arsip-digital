@@ -1,0 +1,6 @@
+{
+  "name": "Arsip Surat",
+  "description": "Aplikasi pengarsipan surat masuk dan surat keluar digital dengan klasifikasi kategori, status, disposisi, dan statistik penanganan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
